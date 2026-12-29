@@ -41,10 +41,10 @@
         <b>Full-Stack Multimodal Desktop AI Companion</b> built on Waveshare <b>ESP32-P4-WIFI6-DEV-KIT</b> (10.1" MIPI-DSI touchscreen + OV5647 MIPI-CSI + ES8311 full-duplex audio), paired with a Python multi-engine AI Agent gateway and a self-fine-tuned <b>Qwen2.5-7B LoRA (SFT + DPO)</b> local model.
       </p>
       <ul>
-        <li><b>34.6 fps</b> OV5647 hardware ISP preview &amp; <b>13 ms</b> HW JPEG capture</li>
-        <li><b>~100 ms</b> offline wake-word screening + <b>15–50 ms</b> warm TTS worker</li>
-        <li><b>~50 tok/s</b> offline <code>xiaop-7b</code> on 8GB laptop GPU ($0 API cost)</li>
-        <li>Autonomous Windows / Android / HarmonyOS GUI control + optional ESP32-S3 passive 4G LTE RF radar</li>
+        <li><b>537–659 ms TTFA</b> single-request streaming voice pipeline (Chunked Binary TLV)</li>
+        <li><b>iOS 18 Liquid Glass OS</b> + AIDA64 RTX telemetry sub-screen + FreeRTOS Dual-Core Profiler &amp; Crash Blackbox</li>
+        <li><b>~50 tok/s</b> offline <code>xiaop-7b</code> LoRA (SFT+DPO) + on-device ESP-WHO Face AI &amp; ESP-SR WakeNet9</li>
+        <li>Dual-layer <b>MCP Server</b> (20 on-device + 6 host tools) + verified ESP32-S3 passive 4G LTE RF radar</li>
       </ul>
       <p>
         <a href="https://github.com/gtr868/esp32-p4-ai-agent"><img src="https://img.shields.io/github/stars/gtr868/esp32-p4-ai-agent?style=flat-square&logo=github&color=E5A93C" alt="Stars"></a>
