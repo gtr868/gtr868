@@ -7,6 +7,7 @@
 [![GitHub Followers](https://img.shields.io/github/followers/gtr868?style=flat-square&logo=github&label=Followers&color=1E354D)](https://github.com/gtr868?tab=followers)
 [![GitHub Stars](https://img.shields.io/github/stars/gtr868?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=E5A93C)](https://github.com/gtr868?tab=repositories)
 [![Flagship Repo](https://img.shields.io/badge/Flagship-esp32--p4--ai--agent-6C48E6?style=flat-square&logo=espressif&logoColor=white)](https://github.com/gtr868/esp32-p4-ai-agent)
+[![FPGA RL Repo](https://img.shields.io/badge/FPGA%20RL-fpga--helicopter--rl-0071C5?style=flat-square)](https://github.com/gtr868/fpga-helicopter-rl)
 [![Open Source](https://img.shields.io/badge/Open%20Source-MIT%20License-1C8A4E?style=flat-square)](https://github.com/gtr868/esp32-p4-ai-agent/blob/main/LICENSE)
 
 **Building hardware that thinks, sees, and acts — from bare-metal silicon to local LLMs.**  
@@ -26,7 +27,7 @@
 
 ---
 
-### Featured Open-Source Project · 开源代表作
+### Featured Open-Source Projects · 开源代表作
 
 <table>
   <tr>
@@ -50,6 +51,30 @@
         <a href="https://github.com/gtr868/esp32-p4-ai-agent"><img src="https://img.shields.io/github/stars/gtr868/esp32-p4-ai-agent?style=flat-square&logo=github&color=E5A93C" alt="Stars"></a>
         <a href="https://github.com/gtr868/esp32-p4-ai-agent/actions/workflows/ci.yml"><img src="https://github.com/gtr868/esp32-p4-ai-agent/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
         <a href="https://github.com/gtr868/esp32-p4-ai-agent/releases"><img src="https://img.shields.io/github/v/tag/gtr868/esp32-p4-ai-agent?style=flat-square&label=Release&color=6C48E6" alt="Release"></a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="46%" valign="middle" align="center">
+      <a href="https://github.com/gtr868/fpga-helicopter-rl">
+        <img src="https://raw.githubusercontent.com/gtr868/fpga-helicopter-rl/main/docs/assets/demo_hard_v4a.gif" alt="EP4CE10 Pure On-Chip Q2.14 PPO Helicopter RL Demo" width="100%">
+      </a>
+    </td>
+    <td width="54%" valign="middle">
+      <h3><a href="https://github.com/gtr868/fpga-helicopter-rl">fpga-helicopter-rl (Pure On-Chip FPGA RL)</a></h3>
+      <p>
+        <b>Zero-DuPont-Wire On-Chip Reinforcement Learning System</b> on an Altera Cyclone IV <b>EP4CE10F17C8</b> FPGA — integrating a real-time 720×480 HDMI game engine, <b>Q2.14 fixed-point PPO neural network</b>, 60 Hz bidirectional USB-UART telemetry, and W25Q16 Flash standalone boot.
+      </p>
+      <ul>
+        <li><b>54.6 μs inference</b> (1,474 cycles @ 27 MHz, <code>0.33%</code> frame budget) via serial-MAC <code>10→32→32→2</code> Q2.14 MLP + 257-entry <code>tanh</code> LUT</li>
+        <li><b>Zero safety guardrails</b>: <code>100%</code> EASY / <code>100%</code> NORMAL / <b><code>94%</code> HARD (80 px)</b> across 100 FPGA LFSR routes (<code>10,000/10,000</code> endurance on seed <code>0x1ACE</code>)</li>
+        <li><b>8,300 FPS/core</b> bit-exact Python-to-Verilog PPO environment with lookahead reward shaping (zero Sim-to-Real gap)</li>
+        <li>Open-source <b>60 Hz PC telemetry mirror</b> (altitude/corridor &amp; velocity/throttle waveforms + remote buzzer mute) &amp; prebuilt Windows EXE / <code>.jic</code> Flash firmware</li>
+      </ul>
+      <p>
+        <a href="https://github.com/gtr868/fpga-helicopter-rl"><img src="https://img.shields.io/github/stars/gtr868/fpga-helicopter-rl?style=flat-square&logo=github&color=E5A93C" alt="Stars"></a>
+        <a href="https://github.com/gtr868/fpga-helicopter-rl"><img src="https://img.shields.io/badge/EP4CE10-Q2.14%20Pure--NN-0071C5?style=flat-square" alt="EP4CE10 Q2.14"></a>
+        <a href="https://github.com/gtr868/fpga-helicopter-rl/releases"><img src="https://img.shields.io/github/v/tag/gtr868/fpga-helicopter-rl?style=flat-square&label=Release&color=6C48E6" alt="Release"></a>
       </p>
     </td>
   </tr>
